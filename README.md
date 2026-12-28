@@ -273,8 +273,10 @@ An AI model which helps users to understand the github repository by architectur
 
 ---
 ### MotionQ — AI-Powered Creative Studio
+
 An AI-powered browser studio that turns static designs into motion graphics using **Gemini**, **OpenCV**, and **NumPy FFT** — featuring an AI Creative Director, AI Design Doctor, 20 motion presets, multi-contour Fourier epicycles (up to 120s), smart timeline, and AI Brand Kits.
-🔗 **[Try It Out Live](https://motionq-creative-studio.embarko.app/)** · 💻 **[Source Code](https://github.com/visionary-code-studio/MotionQ)**
+
+🔗 **[Try It Out Live](https://motionq-creative-studio.embarko.app/)** 
 ---
 
 ## 📜 Certifications
