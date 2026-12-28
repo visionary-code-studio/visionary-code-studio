@@ -209,7 +209,7 @@ One of my signature development approaches — blending intuitive design sense w
 | **Internship in Hello World SNU Web Dev Course** | [[Proof](https://lnkd.in/p/dqKEUQMx)] |
 | **Continuously Participating in PrompWar Virtual Challenges** | Learning Vibe-Coding X Loop-Engineering  Dilemma |
 | Campus Ambassador at Cloud Junction |
-| Campus Ambassador at Physics Wallah |
+
 
 ---
 
@@ -272,6 +272,9 @@ An AI-powered platform concept focused on intelligent automation and next-gen ga
 An AI model which helps users to understand the github repository by architecture diagram and summaries.
 
 ---
+### MotionQ — AI-Powered Creative Studio
+An AI-powered browser studio that turns static designs into motion graphics using **Gemini**, **OpenCV**, and **NumPy FFT** — featuring an AI Creative Director, AI Design Doctor, 20 motion presets, multi-contour Fourier epicycles (up to 120s), smart timeline, and AI Brand Kits.
+🔗 **[Try It Out Live](https://motionq-creative-studio.embarko.app/)** · 💻 **[Source Code](https://github.com/visionary-code-studio/MotionQ)**
 ---
 
 ## 📜 Certifications
