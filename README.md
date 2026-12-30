@@ -320,15 +320,25 @@ An AI-powered browser studio that turns static designs into motion graphics usin
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=visionary-code-studio&show_icons=true&theme=tokyonight&rank_icon=github"/>
+<img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=visionary-code-studio&show_icons=true&theme=tokyonight&rank_icon=github&hide_border=true"/>
 
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=visionary-code-studio&theme=tokyonight"/>
+<img height="180" alt="GitHub streak stats" src="https://streak-stats.demolab.com/?user=visionary-code-studio&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=visionary-code-studio&layout=compact&theme=tokyonight&langs_count=8"/>
+<img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=visionary-code-studio&layout=compact&theme=tokyonight&langs_count=8&hide_border=true"/>
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/visionary-code-studio/visionary-code-studio/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/visionary-code-studio/visionary-code-studio/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/visionary-code-studio/visionary-code-studio/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 </div>
 
